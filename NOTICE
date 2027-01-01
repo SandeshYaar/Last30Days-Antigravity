@@ -1,0 +1,32 @@
+last30days-skill
+Copyright (c) 2026 Matt Van Horn
+
+Licensed under the MIT License (see LICENSE).
+
+This repository ("last30days-antigravity") is an independent, non-official
+Google Antigravity plugin packaging based on:
+
+  Project:  last30days-skill (v5.1.2)
+  Author:   Matt Van Horn (@mvanhorn, mvanhorn@gmail.com)
+  Source:   https://github.com/mvanhorn/last30days-skill
+  Commit:   9b89f81a79a0669066d2fcb3345424435c377040 (2026-12-30)
+  License:  MIT License
+
+Summary of changes / additions in this Google Antigravity package:
+- Copied verbatim from upstream: LICENSE, assets/icon.svg (as assets/logo.svg),
+  skills/last30days/SKILL.md, scripts/, references/, agents/, and
+  docs/upstream-*.md (including CONTRIBUTORS.md).
+- Omitted skills/last30days/assets/ (~13.7 MB of demo images/MP3) to keep the
+  plugin lightweight.
+- Omitted upstream Go MCP server (mcp/) and Claude Code hooks.json.
+- Added: plugin.json, scripts/install.mjs, scripts/install.ps1,
+  scripts/install.sh, README.md, CREDITS.md, NOTICE, and .gitignore.
+
+--- GOOD-FAITH COMMUNITY NOTICE & CONTACT ---
+This free adaptation (Last30Days-Antigravity) is shared solely to help people use
+mvanhorn/last30days-skill (https://github.com/mvanhorn/last30days-skill) inside Google Antigravity —
+never to harm, impersonate, or take credit away from the original creators.
+All original credit belongs to: Matt Van Horn (@mvanhorn).
+For any issue, attribution correction, or removal request, contact:
+  29.sandesh.work@gmail.com
+--- END GOOD-FAITH NOTICE ---

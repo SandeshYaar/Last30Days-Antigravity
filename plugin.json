@@ -1,0 +1,21 @@
+{
+  "name": "last30days-antigravity",
+  "displayName": "last30days for Antigravity",
+  "version": "5.1.2",
+  "description": "Research any topic across Reddit, X, YouTube, TikTok, Instagram, Hacker News, Polymarket, GitHub, and more from mvanhorn/last30days-skill v5.1.2 (MIT, by Matt Van Horn), packaged natively for Google Antigravity.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run /last30days on AI coding agents and summarize what people actually upvoted",
+    "Compare two tools over the last 30 days across Reddit, X, HN, and GitHub",
+    "Show my last30days doctor status and which research sources are configured"
+  ],
+  "author": {
+    "name": "Matt Van Horn (@mvanhorn) — Antigravity plugin packaging",
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  "homepage": "https://github.com/mvanhorn/last30days-skill",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  }
+}
